@@ -1,0 +1,26 @@
+.main {
+    border-radius: 25px;
+    border: 2px solid #ddd;
+    background-color: #fff;
+    padding: 20px;
+    margin: 20px;
+    width: 500px;
+    height: 400px;
+     overflow:auto;
+    float:left;
+}
+
+
+	
+
+.resdiv {
+    border-radius: 25px;
+    border: 2px solid #ddd;
+    background-color: #fff;
+    padding: 20px;
+    margin: 20px;
+    width: 600px;
+    height: 400px;
+    float:right;
+    overflow:auto;
+}
